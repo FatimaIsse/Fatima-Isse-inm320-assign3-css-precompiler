@@ -1,0 +1,21 @@
+{
+  "name": "inm320-assign3-css-precompiler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "server": "lite-server --baseDir=\"public\"",
+  "sass": "sass --watch src/scss/style.scss:public/assets/css/style.css",
+  "start": "concurrently \"npm run server\" \"npm run sass\""
+},
+  "keywords": [],
+  "author": "Fatima Isse",
+  "license": "private",
+  "private": true,
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "lite-server": "^2.6.1",
+    "sass": "^1.97.3"
+  }
+}
